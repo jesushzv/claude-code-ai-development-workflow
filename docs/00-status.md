@@ -17,8 +17,13 @@
 | Positioning | — | | |
 | Architecture | — | | |
 | Build plan | — | | phases: 0/0 complete |
+| CI pipeline | — | | set up / skipped-on-record |
 | Review | — | | APPROVED / NEEDS_FIX |
 | Security | — | | PASS / FAIL / skipped-on-record |
+| Design review | — | | done / skipped-on-record |
+| Perf audit | — | | done / skipped-on-record |
+| Legal (first deploy) | — | | privacy+ToS+consent+tax, per compliance.md |
+| Observability | — | | verified / skipped-on-record |
 | Ship | — | | |
 | Launch | — | | |
 

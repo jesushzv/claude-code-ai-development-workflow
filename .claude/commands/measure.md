@@ -5,7 +5,7 @@ argument-hint: "[optional: 'setup' to plan instrumentation, or a period like 'la
 
 Measure the product against its own targets. Mode: **$ARGUMENTS**
 
-**Inputs:** the PRD's success metrics (`docs/product/02-prd.md`) — activation, retention, revenue, each with a target. Those targets, set before launch, are the anti-rationalization device: read the numbers against them, not against hope. Metric definitions, formulas, and benchmarks come from `.claude/references/saas-finance.md` — use its definitions (and its traps list: small-number theater, fictional early LTV) verbatim.
+**Inputs:** the PRD's success metrics (`docs/product/02-prd.md`) — activation, retention, revenue, each with a target — plus every release hypothesis in `docs/product/04-roadmap.md`, every experiment past its end date in `docs/launch/05-experiments.md`, and the feedback themes in `docs/launch/04-feedback.md` (the qualitative "why" behind the numbers). The pre-set targets and thresholds are the anti-rationalization device: read the numbers against them, not against hope — and never edit a target in the same session that grades it. Metric definitions, formulas, and benchmarks come from `.claude/references/saas-finance.md` — use its definitions (and its traps list: small-number theater, fictional early LTV) verbatim.
 
 ## `setup` mode (pre- or at launch)
 
@@ -15,7 +15,8 @@ Audit that every PRD metric has a PostHog event actually firing (check the code,
 
 1. **Pull the numbers** for the period — from the PostHog MCP if connected, otherwise ask the founder to paste dashboard numbers. Never estimate a metric you didn't retrieve (PB-8); missing data is reported as missing.
 2. **Compare to targets** and to the previous period. Separate signal from noise honestly — 5 users to 8 users is not "+60% growth", it's too-early-to-tell.
-3. **Diagnose the binding constraint** — the one funnel stage losing the most people relative to target. Traffic, activation, retention, or monetization: name it, with the numbers.
-4. **Recommend one focus for next period**, aimed at the binding constraint. Not three initiatives — one. Update the assumption ledger: launch validated or invalidated some [ASSUMPTION]s from validation/positioning; move them to `docs/knowledge/assumptions.md` with their outcome.
-5. **Honest-exit check.** If the trend has been under target for 3+ consecutive periods, put iterate / pivot / sunset on the table explicitly with the evidence. Sunsetting a product that isn't working is a portfolio win, not a failure — the workflow exists to make the next bet cheaper.
-6. Append the dated review to `docs/launch/02-metrics.md`, update `docs/00-status.md`.
+3. **Grade what was bet on:** every roadmap release hypothesis whose release shipped, and every `/grow` experiment past its end date — VALIDATED / REFUTED / INCONCLUSIVE against its pre-registered threshold, recorded in its file and in `docs/knowledge/assumptions.md`. Ungraded bets are PB-4.
+4. **Diagnose the binding constraint** — the one funnel stage losing the most people relative to target. Traffic, activation, retention, or monetization: name it, with the numbers and with the feedback ledger's "why" where it speaks. If the constraint is monetization, the recommendation includes re-running the pricing analysis (`/positioning`'s revisit signal has an owner: this step).
+5. **Recommend one focus for next period**, aimed at the binding constraint — usually a `/grow` experiment or a `/roadmap` candidate. Not three initiatives — one; the founder is also the WIP limit, so sanity-check the recommendation against the hours they actually have this period. Update the assumption ledger: launch validated or invalidated some [ASSUMPTION]s from validation/positioning; move them to `docs/knowledge/assumptions.md` with their outcome.
+6. **Honest-exit check.** If the trend has been under target for 3+ consecutive periods, put iterate / pivot / sunset on the table explicitly with the evidence. Sunsetting a product that isn't working is a portfolio win, not a failure — the workflow exists to make the next bet cheaper.
+7. Append the dated review to `docs/launch/02-metrics.md`, update `docs/00-status.md`.

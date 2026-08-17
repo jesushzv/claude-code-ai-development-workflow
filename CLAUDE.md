@@ -12,7 +12,8 @@ Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review →
                   → /design-review → /ship
                   (once, early: /ci-pipeline; pre-launch: /perf-audit, /observability;
                    LLM features: /ai-integrate)
-Stage 4 GROW      /launch → /measure (cadence) → /watch-competitors (monthly) → /roadmap → /retro
+Stage 4 GROW      /launch → /measure (cadence) → /grow (experiments) ↔ /feedback
+                  → /watch-competitors (monthly) → /roadmap → /retro
 Anytime           /workflow-status  /continue-work  /adversary <target>  /hotfix  /sync-template
 ```
 

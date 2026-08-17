@@ -5,7 +5,7 @@ argument-hint: "[optional: horizon, e.g. 'next quarter', or a candidate theme to
 
 Plan the post-v1 roadmap. Notes: **$ARGUMENTS**
 
-**Inputs:** the latest `/measure` reviews (`docs/launch/02-metrics.md` — the binding constraint drives everything), the PRD's Out-of-scope list (the deferred backlog), user feedback the founder supplies, and `docs/knowledge/` (decisions constrain, invalidated assumptions redirect).
+**Inputs:** the latest `/measure` reviews (`docs/launch/02-metrics.md` — the binding constraint drives everything), the PRD's Out-of-scope list (the deferred backlog), the themed feedback ledger (`docs/launch/04-feedback.md` — run `/feedback digest` first if it's stale), and `docs/knowledge/` (decisions constrain, invalidated assumptions redirect).
 
 ## Rules
 

@@ -19,7 +19,7 @@ How to actually run this workflow — the narrative manual. The README is the re
 
 **Weeks 3–6 — build.** `/architecture` (data model + expensive-to-reverse decisions only) → `/build-plan` (3–6 vertical slices, each demoable) → then the loop: `/build` a phase, look at it, repeat. Run `/ci-pipeline` once early so merges are guarded; any LLM-powered feature goes through `/ai-integrate` (evals before shipping, cost caps, injection safety). When the last phase lands: `/review` → `/security-check` → `/design-review` → `/perf-audit` (fast pass) → `/ship first-deploy` → `/observability` (error tracking and alerts live *before* traffic arrives). Expect the review gates to bounce you once or twice; that's them working. Fix loops cap at 3 — if a gate keeps failing, the decision escalates to you, on the record.
 
-**Launch week.** `/launch` picks the channel from validation evidence and drafts every asset ready-to-publish. Launch day itself is your job: publish on schedule, live in the comments, PostHog live view open. The plan includes the breakage contact-sheet; `/hotfix` is the fire lane if something breaks with traffic on it.
+**Launch week.** `/launch` picks the channel from validation evidence and drafts every asset ready-to-publish — including the day-2+ motion from the growth playbook (content/community for PLG, founder-led sales for B2B). The legal gate ran at `/ship first-deploy` (privacy policy, terms, replay consent, Stripe Tax — see `.claude/references/compliance.md`), so launch traffic arrives on a compliant product. Launch day itself is your job: publish on schedule, live in the comments, PostHog live view open. The plan includes the breakage contact-sheet; `/hotfix` is the fire lane if something breaks with traffic on it.
 
 **After.** `/measure setup` before or at launch (verify every PRD metric actually fires), then the growth cadence below.
 
@@ -27,11 +27,22 @@ How to actually run this workflow — the narrative manual. The README is the re
 
 | When | Command | Why |
 |---|---|---|
-| Weekly (early), then biweekly | `/measure` | Numbers vs. the PRD's own targets; names the one binding constraint; the honest-exit check keeps you from zombie-running a dead product |
+| Continuously (minutes) | `/feedback` | Capture user quotes as they arrive; `digest` before each roadmap — the qualitative twin of the metrics |
+| Weekly (early), then biweekly | `/measure` | Numbers vs. the PRD's own targets; grades every running experiment and release hypothesis; names the one binding constraint; the honest-exit check keeps you from zombie-running a dead product |
+| Between releases, one at a time | `/grow` | Day-scale experiments against the binding constraint, pre-registered thresholds — the learning loop that's faster than shipping releases |
 | Monthly | `/watch-competitors` | Diffable snapshot; only material changes surface. Schedulable: `claude -p "/watch-competitors"` from cron or a Routine |
 | Per release (or monthly) | `/retro` | Harvest lessons/assumptions/decisions — the compounding asset |
 | Quarterly-ish | `/roadmap` | Re-sequence the next 1–3 releases from what `/measure` learned |
 | When the template repo improves | `/sync-template` | Pull workflow fixes into this project |
+
+## Protecting the founder
+
+The workflow's scarcest resource isn't tokens — it's you, and every plan above silently assumes you're available. Guardrails:
+
+- **WIP limit: one product in Build at a time.** Ideas can queue in Stage 0 indefinitely; validation is cheap enough to overlap; but two concurrent build stages means both ship late and worse. `/compare-ideas` is allowed to say "finish what's building first" — let it.
+- **Budget the cadence in hours before adopting it.** The full growth cadence plus support plus a weekly channel motion is roughly 1–2 days/week before any building happens. If that's not true of your week, cut the cadence deliberately (biweekly `/measure`, monthly digest) rather than silently skipping — a cadence you quietly abandon stops being data.
+- **`/measure` sanity-checks its own recommendation against your capacity** — one focus per period is a rule precisely because you are the bottleneck. If three periods in a row end with the focus not attempted, that's not a discipline failure to feel bad about; it's a signal the cadence is oversized — shrink it, on the record.
+- **Watch for the burnout tells** the same way `/measure` watches churn: dreading the product you're building (an input `/compare-ideas` explicitly scores), support debt piling unanswered, retros skipped twice running. Any of these outranks the roadmap — the fix (a week off, sunsetting a product, hiring out support) is a legitimate `/roadmap` entry.
 
 ## Fast lanes and forks
 

@@ -55,7 +55,9 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 | `/design-review` | 3/4 | Pre-launch UI polish pass: catches generic-AI-slop tells (default-theme look, placeholder residue, state poverty) |
 | `/perf-audit` | 3/4 | Latency (N+1s, bundles, slow queries) + per-user unit cost (LLM/API) vs. pricing's margin floor |
 | `/watch-competitors` | 4 | Re-runnable diffable competitor/pricing snapshot; reports material changes only; cron/Routine-schedulable |
-| `/roadmap` | 4 | Sequence the next 1–3 releases from /measure's binding constraint + deferred backlog, each with a testable hypothesis |
+| `/grow` | 4 | Day-scale growth experiments against the binding constraint, pre-registered thresholds, graded by /measure — backed by the growth-tactics playbook (CRO, dunning, lifecycle email, SEO, B2B sales) |
+| `/feedback` | 4 | Capture and theme user feedback (support, cancellations, public mentions) into a ledger that /measure and /roadmap read |
+| `/roadmap` | 4 | Sequence the next 1–3 releases from /measure's binding constraint + feedback themes + deferred backlog, each with a testable hypothesis |
 | `/workflow-status` | any | Where am I, which gates are open, exactly one next action |
 | `/continue-work` | any | Resume from wherever the project actually stands |
 | `/adversary <target>` | any | Hostile review of any artifact, diff, or decision on demand |
@@ -86,7 +88,8 @@ docs/
 ├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship,
 │                           06-design-review, 07-hotfixes, 08-perf-audit,
 │                           09-observability, 10-ai-integration
-├── launch/                 01-launch-plan, 02-metrics, 03-competitor-watch
+├── launch/                 01-launch-plan, 02-metrics, 03-competitor-watch,
+│                           04-feedback, 05-experiments
 ├── knowledge/              lessons, assumptions, decisions — the compounding asset
 └── templates/              the blank forms each command fills in
 ```
@@ -105,6 +108,8 @@ docs/
 ## Stack
 
 Opinionated defaults in `.claude/references/stack.md`: Next.js + TypeScript, Supabase (RLS everywhere), Vercel, PostHog, Stripe, Resend; React Native + Expo for mobile. Override per project with a `## Stack` section in `CLAUDE.md` — commands respect the override.
+
+Other references: `saas-finance.md` (metric formulas, indie benchmarks, traps), `growth-tactics.md` (execution playbooks per funnel constraint, incl. founder-led B2B sales), `compliance.md` (launch legal basics: privacy, ToS, consent, Stripe Tax — gated at first deploy), `research-protocol.md`, `prohibited-behaviors.md`.
 
 ## Customizing the workflow
 

@@ -15,12 +15,4 @@ Report the project's position in the lifecycle. Read-only — change nothing.
    - **Next command**, with a one-line reason — always end with exactly one recommended action
 3. If the status file has drifted from reality, offer to fix it (that's the one write this command may make, with permission).
 
-Lifecycle map for reference:
-
-```
-Stage 0 IDEA      /new-idea → /compare-ideas
-Stage 1 VALIDATE  /validate-idea            gate: GO
-Stage 2 DEFINE    /prd → /positioning
-Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review → /security-check → /ship
-Stage 4 GROW      /launch → /measure (cadence) → /retro
-```
+The lifecycle map lives in `CLAUDE.md` (single source — do not duplicate it here); recommend the next command from that map plus the cadence table in `docs/PLAYBOOK.md` for post-launch periods.

@@ -15,6 +15,6 @@ Create the launch plan and copy. Founder notes: **$ARGUMENTS**
    - The primary-channel post (e.g. PH tagline + description + first comment, or Show HN title + text)
    - 2–3 social posts and a launch email to any waitlist
 3. **Day-1 checklist:** publish sequence with times, monitoring (PostHog live view, error tracking), a plan for responding to comments fast (the founder's #1 launch-day job), and a "if something breaks" contact-sheet referencing the rollback plan in `docs/engineering/05-ship.md`.
-4. **Day-2+ plan** — launches are spikes, businesses are slopes: the repeatable weekly motion for the primary channel (e.g. 2 content pieces + 10 community answers per week), and the metric from the PRD that tells you in 30 days whether the channel works.
+4. **Day-2+ plan** — launches are spikes, businesses are slopes: the repeatable weekly motion for the primary channel, built from the matching section of `.claude/references/growth-tactics.md` (content/community motion for PLG; the founder-led sales playbook — list, 3-touch sequence, demo-call loop — for B2B), and the metric from the PRD that tells you in 30 days whether the channel works.
 5. **Adversary gate** on the plan — especially the channel assumptions and whether the copy passes the "target user recognizes themselves" test.
 6. Write `docs/launch/01-launch-plan.md` using `docs/templates/launch-plan.md`, update `docs/00-status.md`. Next: launch (the founder's job), then `/measure`.
