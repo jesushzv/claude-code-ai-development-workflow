@@ -50,6 +50,8 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 | `/measure` | 4 | Metrics vs. the PRD's own targets; names the binding constraint; honest-exit check |
 | `/retro` | 4 | Harvest lessons/assumptions/decisions into `docs/knowledge/` — the compounding asset |
 | `/ci-pipeline` | 3 | Generate GitHub Actions CI (lint/typecheck/test on PR) so /ship's CI gate exists |
+| `/observability` | 3 | Error tracking (Sentry), uptime checks, and a page-me-vs-digest alert policy — verified with a real test event |
+| `/ai-integrate <feature>` | 3 | LLM features the disciplined way: design ADRs, versioned prompts, evals as the gate, cost/injection guardrails |
 | `/design-review` | 3/4 | Pre-launch UI polish pass: catches generic-AI-slop tells (default-theme look, placeholder residue, state poverty) |
 | `/perf-audit` | 3/4 | Latency (N+1s, bundles, slow queries) + per-user unit cost (LLM/API) vs. pricing's margin floor |
 | `/watch-competitors` | 4 | Re-runnable diffable competitor/pricing snapshot; reports material changes only; cron/Routine-schedulable |
@@ -82,7 +84,8 @@ docs/
 ├── ideas/<slug>.md         the portfolio, killed ideas included
 ├── product/                01-validation, 02-prd, 03-positioning, 04-roadmap
 ├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship,
-│                           06-design-review, 07-hotfixes, 08-perf-audit
+│                           06-design-review, 07-hotfixes, 08-perf-audit,
+│                           09-observability, 10-ai-integration
 ├── launch/                 01-launch-plan, 02-metrics, 03-competitor-watch
 ├── knowledge/              lessons, assumptions, decisions — the compounding asset
 └── templates/              the blank forms each command fills in

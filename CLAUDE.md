@@ -9,7 +9,9 @@ Stage 0 IDEA      /new-idea → /compare-ideas
 Stage 1 VALIDATE  /validate-idea                     gate: GO / PIVOT / KILL
 Stage 2 DEFINE    /prd → /positioning
 Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review → /security-check
-                  → /design-review → /ship        (once, early: /ci-pipeline; pre-launch: /perf-audit)
+                  → /design-review → /ship
+                  (once, early: /ci-pipeline; pre-launch: /perf-audit, /observability;
+                   LLM features: /ai-integrate)
 Stage 4 GROW      /launch → /measure (cadence) → /watch-competitors (monthly) → /roadmap → /retro
 Anytime           /workflow-status  /continue-work  /adversary <target>  /hotfix  /sync-template
 ```
