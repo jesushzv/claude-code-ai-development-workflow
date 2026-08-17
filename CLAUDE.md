@@ -8,10 +8,13 @@ This project uses a staged idea-to-launch workflow. Full docs: `README.md`. Comm
 Stage 0 IDEA      /new-idea → /compare-ideas
 Stage 1 VALIDATE  /validate-idea                     gate: GO / PIVOT / KILL
 Stage 2 DEFINE    /prd → /positioning
-Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review → /security-check → /ship
-Stage 4 GROW      /launch → /measure (cadence) → /retro
-Anytime           /workflow-status  /continue-work  /adversary <target>
+Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review → /security-check
+                  → /design-review → /ship        (once, early: /ci-pipeline; pre-launch: /perf-audit)
+Stage 4 GROW      /launch → /measure (cadence) → /watch-competitors (monthly) → /roadmap → /retro
+Anytime           /workflow-status  /continue-work  /adversary <target>  /hotfix  /sync-template
 ```
+
+Narrative manual: `docs/PLAYBOOK.md`.
 
 Gates are real: don't start a stage whose predecessor's gate is missing or failed. The founder can waive any gate — but the waiver is recorded in `docs/00-status.md`, never silent.
 

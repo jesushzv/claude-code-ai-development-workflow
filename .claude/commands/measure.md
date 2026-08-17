@@ -5,7 +5,7 @@ argument-hint: "[optional: 'setup' to plan instrumentation, or a period like 'la
 
 Measure the product against its own targets. Mode: **$ARGUMENTS**
 
-**Inputs:** the PRD's success metrics (`docs/product/02-prd.md`) — activation, retention, revenue, each with a target. Those targets, set before launch, are the anti-rationalization device: read the numbers against them, not against hope.
+**Inputs:** the PRD's success metrics (`docs/product/02-prd.md`) — activation, retention, revenue, each with a target. Those targets, set before launch, are the anti-rationalization device: read the numbers against them, not against hope. Metric definitions, formulas, and benchmarks come from `.claude/references/saas-finance.md` — use its definitions (and its traps list: small-number theater, fictional early LTV) verbatim.
 
 ## `setup` mode (pre- or at launch)
 

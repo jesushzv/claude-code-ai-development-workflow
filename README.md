@@ -13,6 +13,8 @@ This is a **template repo** — one clone per idea:
 3. Start with `/new-idea <your idea>` — or `/validate-idea` if you're already committed to it.
 4. Copy `docs/templates/status.md` to `docs/00-status.md` (the first command you run will do this for you if you forget).
 
+**Read `docs/PLAYBOOK.md`** for the narrative version: the full idea-to-launch arc, the weekly/monthly cadence, and the fast lanes.
+
 Keep one clone as your **portfolio hub** if you like — a place where `/new-idea` and `/compare-ideas` manage the backlog before an idea graduates to its own repo.
 
 ## The lifecycle
@@ -47,9 +49,16 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 | `/launch` | 4 | Evidence-based channel pick, ready-to-publish copy, day-1 checklist, day-2+ motion |
 | `/measure` | 4 | Metrics vs. the PRD's own targets; names the binding constraint; honest-exit check |
 | `/retro` | 4 | Harvest lessons/assumptions/decisions into `docs/knowledge/` — the compounding asset |
+| `/ci-pipeline` | 3 | Generate GitHub Actions CI (lint/typecheck/test on PR) so /ship's CI gate exists |
+| `/design-review` | 3/4 | Pre-launch UI polish pass: catches generic-AI-slop tells (default-theme look, placeholder residue, state poverty) |
+| `/perf-audit` | 3/4 | Latency (N+1s, bundles, slow queries) + per-user unit cost (LLM/API) vs. pricing's margin floor |
+| `/watch-competitors` | 4 | Re-runnable diffable competitor/pricing snapshot; reports material changes only; cron/Routine-schedulable |
+| `/roadmap` | 4 | Sequence the next 1–3 releases from /measure's binding constraint + deferred backlog, each with a testable hypothesis |
 | `/workflow-status` | any | Where am I, which gates are open, exactly one next action |
 | `/continue-work` | any | Resume from wherever the project actually stands |
 | `/adversary <target>` | any | Hostile review of any artifact, diff, or decision on demand |
+| `/hotfix <what broke>` | any | Emergency lane: root-cause, minimal fix, scoped review, ship, backfill — ceremony compressed, honesty not |
+| `/sync-template` | any | Pull workflow improvements from the template repo into this project (never touches project artifacts) |
 
 ## Agents
 
@@ -69,10 +78,12 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 ```
 docs/
 ├── 00-status.md            single source of truth: stage, gate ledger, waivers, log
+├── PLAYBOOK.md             the founder's operating manual — start here
 ├── ideas/<slug>.md         the portfolio, killed ideas included
-├── product/                01-validation, 02-prd, 03-positioning
-├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship
-├── launch/                 01-launch-plan, 02-metrics
+├── product/                01-validation, 02-prd, 03-positioning, 04-roadmap
+├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship,
+│                           06-design-review, 07-hotfixes, 08-perf-audit
+├── launch/                 01-launch-plan, 02-metrics, 03-competitor-watch
 ├── knowledge/              lessons, assumptions, decisions — the compounding asset
 └── templates/              the blank forms each command fills in
 ```
