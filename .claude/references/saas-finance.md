@@ -27,6 +27,17 @@ Definitions, formulas, and solo-stage benchmarks. `/measure` uses these definiti
 - **Gross margin:** 80%+ classic SaaS; LLM-heavy products often start 50–70% — margin expansion (caching, model right-sizing via `/perf-audit`) is then a roadmap item, not an afterthought.
 - **Trial→paid:** ~2–5% freemium, ~10–25% free trial with card, ~40%+ trial with card upfront. Know which model you're benchmarking against.
 
+## Product-market fit signals
+
+PMF is not a metric — it's a judgment call these signals inform. `/measure` checks them when deciding whether to keep iterating toward fit or start scaling spend (scaling before fit burns the runway on filling a leaky bucket):
+
+- **Retention curve flattens.** Cohort retention that declines then *plateaus* at a meaningful level (any stable non-zero floor by week 8–12) is the single strongest quantitative signal. A curve still sloping to zero = no fit yet, regardless of top-line growth.
+- **Sean Ellis test:** ask active users "how would you feel if you could no longer use this?" — ≥40% answering "very disappointed" is the classic threshold. At solo scale run it as a one-question in-app survey once there are ~30+ active users; below that, read the verbatims not the percentage.
+- **Organic pull:** users arriving un-attributed (word of mouth, unprompted mentions), feature requests phrased as "I need" not "you should", complaints when something breaks (silence when broken = nobody cared).
+- **Anti-signals that fake it:** launch-spike usage, logo churn masked by acquisition, enthusiasm from friends/other founders, high signups with flat activation.
+
+Decision rule of thumb: **before** these signals, every `/grow` cycle and release should target fit (activation/retention); **after** them, shifting spend and cycles toward acquisition is justified. Record the call in `docs/knowledge/decisions.md` — "we judged PMF reached on DATE because X" is a decision future-you will want to audit.
+
 ## Traps
 
 - **Small-number theater:** growth percentages under ~100 customers are noise; report absolute numbers ("+3 customers") until the base is real.

@@ -39,6 +39,7 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 | `/compare-ideas` | 0 | Rank the backlog, recommend exactly one next bet (killing is a valid answer) |
 | `/validate-idea` | 1 | Market research, competitor scan, honest TAM, Proof-of-Life probe → **GO / PIVOT / KILL** |
 | `/prd` | 2 | One-page PRD: core loop, testable ACs, explicit out-of-scope, measurable success metrics |
+| `/ux-design` | 2 | Screen flow + the critical screen + every state (empty/loading/error) designed on paper before build; customer-voice walks the flow |
 | `/positioning` | 2 | Positioning statement (Moore format), press-release paragraph, pricing hypothesis |
 | `/architecture` | 3 | 1–2 page brief covering only expensive-to-reverse decisions (data model, RLS ownership, lock-ins) |
 | `/build-plan` | 3 | Vertical-slice phases, each with verification defined *before* implementation |
@@ -69,9 +70,14 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 
 ## Agents
 
+Agents exist only where fresh context or a distinct stance earns them — judgment lives in agents, procedure lives in commands.
+
 - **adversary** — read-only hostile reviewer: assumes the artifact is wrong and tries to prove it. Standing gates at validation, PRD, build plan, review, and launch; on demand everywhere else. The co-founder who says no.
 - **code-reviewer** — production-readiness: plan conformance, prohibited-behavior scan, correctness, real tests. Binary verdict, evidence required.
 - **security-reviewer** — pragmatic pre-ship gate tuned to how indie SaaS actually gets breached (IDOR, missing RLS, leaked keys, unverified webhooks), with negative tests for fixed findings.
+- **research-analyst** — protocol-enforcing researcher for market/competitor/demand sweeps: every claim labeled and dated, absence-of-evidence reported as a finding. Dispatched by `/validate-idea` and `/watch-competitors`.
+- **customer-voice** — simulates the validated target persona reacting to copy, onboarding, and pricing with realistic confusion and indifference. A cheap filter before real users see it — its reactions are never validation evidence, and it says so itself.
+- **design-reviewer** — fresh-context UI judge for `/design-review`: walks the running app with Playwright, hunts slop tells and a11y failures, judges against the UX-design artifact rather than abstract taste.
 
 ## The rules that keep it honest
 
@@ -87,7 +93,7 @@ docs/
 ├── 00-status.md            single source of truth: stage, gate ledger, waivers, log
 ├── PLAYBOOK.md             the founder's operating manual — start here
 ├── ideas/<slug>.md         the portfolio, killed ideas included
-├── product/                01-validation, 02-prd, 03-positioning, 04-roadmap
+├── product/                01-validation, 02-prd, 03-positioning, 04-roadmap, 05-ux-design
 ├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship,
 │                           06-design-review, 07-hotfixes, 08-perf-audit,
 │                           09-observability, 10-ai-integration, 11-ops

@@ -5,9 +5,9 @@ argument-hint: "[optional: pages/flows to focus on, or 'full' for the whole app]
 
 Run a design polish review. Scope: **$ARGUMENTS** (default: the core loop's screens + landing page).
 
-AI-built UIs fail in recognizable ways — not broken, just *generic*. This pass hunts those tells before launch. It reviews and reports; fixes are applied afterward with founder approval (small ones can be batched immediately on request).
+AI-built UIs fail in recognizable ways — not broken, just *generic*. This pass hunts those tells before launch. **Dispatch the `design-reviewer` agent** — fresh context, so the UI's judge isn't its builder — with the scope, the checklist below, and `docs/product/05-ux-design.md` (if it exists) as the intent to judge against. The agent reviews and reports; fixes are applied afterward with founder approval (small ones can be batched immediately on request).
 
-## Steps
+## The checklist the agent works
 
 1. **See the real thing.** Run the app and walk the scoped flows — with Playwright screenshots at desktop and mobile widths if available, otherwise by reading the components while explicitly noting the review is code-only (weaker — say so in the report).
 2. **Hunt the slop checklist:**
