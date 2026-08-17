@@ -63,6 +63,9 @@ Each stage ends in a **gate** with a binary verdict (GO/PIVOT/KILL, APPROVED/NEE
 | `/adversary <target>` | any | Hostile review of any artifact, diff, or decision on demand |
 | `/hotfix <what broke>` | any | Emergency lane: root-cause, minimal fix, scoped review, ship, backfill — ceremony compressed, honesty not |
 | `/sync-template` | any | Pull workflow improvements from the template repo into this project (never touches project artifacts) |
+| `/ops-check` | any | Quarterly ops health: **tested** backup restore, dependency updates, credential/emergency-access hygiene, cost drift, continuity doc |
+| `/sunset` | 4 | Deliberate end of life: sell-mode acquisition prep first, else a wind-down that treats users well and harvests the lessons |
+| `/portfolio` | hub | From the portfolio hub: read every product's state, allocate the founder's week (WIP limit enforced), move lessons between living products |
 
 ## Agents
 
@@ -87,7 +90,7 @@ docs/
 ├── product/                01-validation, 02-prd, 03-positioning, 04-roadmap
 ├── engineering/            01-architecture, 02-plan, 03-review, 04-security, 05-ship,
 │                           06-design-review, 07-hotfixes, 08-perf-audit,
-│                           09-observability, 10-ai-integration
+│                           09-observability, 10-ai-integration, 11-ops
 ├── launch/                 01-launch-plan, 02-metrics, 03-competitor-watch,
 │                           04-feedback, 05-experiments
 ├── knowledge/              lessons, assumptions, decisions — the compounding asset

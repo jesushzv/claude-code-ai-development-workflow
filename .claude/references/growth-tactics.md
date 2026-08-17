@@ -38,6 +38,16 @@ For B2B ideas the day-2+ motion is outreach, not content. Solo-scale playbook:
 - **The call**: demo the core loop on *their* data within the first 10 minutes; price on the call; ask for the close or the concrete objection. Every objection is a `/feedback` entry.
 - **Metrics**: replies/meeting rate/close rate per 50 sends, pre-registered like any channel bet. 50 sends with zero meetings is a positioning finding, not a volume problem — revisit `/positioning` before sending 500.
 
+## The audience asset (portfolio-level — compounds across every product)
+
+Distribution is the #1 solo bottleneck, and the only channel you own outright is an audience. Unlike a product, it survives pivots and sunsets — treat it as portfolio infrastructure, not per-product marketing:
+
+- **One home, owned**: a personal/brand newsletter (email list — platforms change, exported lists don't) plus one social platform where your target users actually are. The list is the asset; social is the top of its funnel.
+- **Build-in-public cadence, honestly**: share the real numbers, the failed experiments, the `/retro` lessons — the workflow generates this material for free (a graded experiment is a post; a kill decision is a post). Sanitized highlight reels don't compound; specifics do.
+- **Between probe and launch, keep the waitlist warm**: the validation landing page collected emails — one short update every 2–3 weeks during the build (a real screenshot, a decision made, an honest delay) keeps launch day from opening to a cold list. Queue it into the build phases; a warm 200-person list beats most launch-day channel spikes.
+- **Every product feeds the asset**: launch posts, changelog updates, sunset postmortems all point back to the list. When product N+1 hits `/launch`, the audience *is* the primary channel candidate — and its size/warmth is a [FACT] in that launch plan, not a hope.
+- Budget it like any channel: it costs founder-hours (CAC includes them) — ~2 hours/week sustained beats 10 hours in launch week only.
+
 ## Rules of engagement
 
 - One experiment per constraint at a time; grade before the next (see `/grow`).

@@ -20,5 +20,6 @@ Write the implementation plan. Founder notes: **$ARGUMENTS**
 2. For each phase: goal (one sentence), tasks (short list), files/areas touched, **verification** (exact commands + expected result + manual check), and rollback note if it touches production data.
 3. Mark phases that can be parallelized in separate worktrees, if any.
 4. Include a standing note: PostHog events from the PRD's success metrics get instrumented in the phase where their feature is built — not batched at the end.
-5. **Adversary gate.** Dispatch the `adversary` agent: missing unhappy paths, phases with unverifiable "done", dependency order errors, scope smuggled in beyond the PRD. Repair.
-6. Write `docs/engineering/02-plan.md` using `docs/templates/plan.md`, update `docs/00-status.md`. Next: `/build`.
+5. **Pre-mortem.** Before the adversary pass, write three sentences: *"It's six months from now and this product failed. The most likely cause was ___. The second was ___. The earliest we could have seen it was ___."* Anything the pre-mortem surfaces that the plan doesn't address becomes either a plan phase, a `/grow` experiment queued for post-launch, or a recorded risk in `docs/knowledge/assumptions.md` — pick one per cause, explicitly.
+6. **Adversary gate.** Dispatch the `adversary` agent: missing unhappy paths, phases with unverifiable "done", dependency order errors, scope smuggled in beyond the PRD, and whether the pre-mortem's causes are honestly addressed. Repair.
+7. Write `docs/engineering/02-plan.md` using `docs/templates/plan.md`, update `docs/00-status.md`. Next: `/build`.

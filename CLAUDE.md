@@ -14,7 +14,9 @@ Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review →
                    LLM features: /ai-integrate)
 Stage 4 GROW      /launch → /measure (cadence) → /grow (experiments) ↔ /feedback
                   → /watch-competitors (monthly) → /roadmap → /retro
+                  end of life: /sunset (wind down or sell)
 Anytime           /workflow-status  /continue-work  /adversary <target>  /hotfix  /sync-template
+                  /ops-check (quarterly)   /portfolio (from the hub, when 2+ products live)
 ```
 
 Narrative manual: `docs/PLAYBOOK.md`.

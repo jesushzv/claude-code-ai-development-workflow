@@ -33,7 +33,11 @@ How to actually run this workflow — the narrative manual. The README is the re
 | Monthly | `/watch-competitors` | Diffable snapshot; only material changes surface. Schedulable: `claude -p "/watch-competitors"` from cron or a Routine |
 | Per release (or monthly) | `/retro` | Harvest lessons/assumptions/decisions — the compounding asset |
 | Quarterly-ish | `/roadmap` | Re-sequence the next 1–3 releases from what `/measure` learned |
+| Quarterly | `/ops-check` | Tested backup restore, dependency updates, credential hygiene, cost drift, continuity doc — the bus-factor insurance |
+| ~2h/week, always | Audience motion | The build-in-public/newsletter cadence from the growth playbook — the one asset that compounds across every product |
+| Weekly, once 2+ products live | `/portfolio` (from the hub) | Allocate the week across products, enforce the WIP limit, move lessons between living products |
 | When the template repo improves | `/sync-template` | Pull workflow fixes into this project |
+| When `/measure` says exit | `/sunset` | Sell-mode first (the docs/ trail is the due-diligence package), else a wind-down that treats users well |
 
 ## Protecting the founder
 
@@ -60,7 +64,7 @@ Gates return binary verdicts on purpose — GO/KILL, APPROVED/NEEDS_FIX, PASS/FA
 
 ## Portfolio hygiene
 
-Keep one clone as the **portfolio hub**: its `docs/ideas/` is the master backlog, and `/compare-ideas` there decides what graduates to its own repo. When a product sunsets (the `/measure` honest-exit), run a final `/retro`, move the big lessons to the hub's knowledge base, and archive the repo. Killed ideas and sunset products aren't failures in this system — they're the training data for your next bet.
+Keep one clone as the **portfolio hub**: its `docs/ideas/` is the master backlog, `/compare-ideas` there decides what graduates to its own repo, and once two or more products are live, weekly `/portfolio` reads every product's status, allocates your hours, and carries lessons between *living* products — not just at the end. The audience asset (growth playbook) also lives at hub level: the newsletter and build-in-public motion belong to you, not to any one product, and every launch borrows them. When a product exits, `/sunset` tries sell-mode first — the workflow's own docs/ trail is the due-diligence package — and a deliberate wind-down otherwise. Killed ideas and sunset products aren't failures in this system — they're the training data for your next bet.
 
 ## Improving the workflow itself
 

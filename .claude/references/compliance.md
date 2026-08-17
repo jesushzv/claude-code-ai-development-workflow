@@ -11,6 +11,8 @@ The legal minimum for a solo SaaS on the default stack, checked as gated items i
 5. **Legal pages wired in** — privacy + terms linked in the footer and at signup ("by signing up you agree…"), refund policy reachable from pricing. `/design-review` treats missing/dead legal links as placeholder residue.
 6. **Data-request handling** — you will eventually get a deletion request: know the answer (Supabase user delete + Stripe customer delete + PostHog person deletion + Resend suppression). Write the 5-line runbook into `docs/engineering/09-observability.md`'s ops notes or the ship artifact.
 
+7. **Accessibility** — the European Accessibility Act (in force since June 2025) makes accessibility a legal requirement for consumer-facing e-commerce/SaaS serving EU customers, with a micro-enterprise exemption you may outgrow — and it's the right default anyway. The workflow's enforcement point is `/design-review`'s accessibility checklist (keyboard path, contrast, labels, alt text); run it before launch and treat failures on the core loop as launch-blockers.
+
 ## Ongoing
 
 - New subprocessor (a new API, an LLM provider) → privacy policy update in the same release. `/ship`'s checklist asks.
