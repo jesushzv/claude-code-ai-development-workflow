@@ -1,0 +1,34 @@
+# Solo Founder Workflow
+
+This project uses a staged idea-to-launch workflow. Full docs: `README.md`. Commands live in `.claude/commands/`; each phase writes an artifact under `docs/` and updates `docs/00-status.md` (the single source of truth — check it at session start; if work seems mid-flight, suggest `/continue-work`).
+
+## Lifecycle
+
+```
+Stage 0 IDEA      /new-idea → /compare-ideas
+Stage 1 VALIDATE  /validate-idea                     gate: GO / PIVOT / KILL
+Stage 2 DEFINE    /prd → /positioning
+Stage 3 BUILD     /architecture → /build-plan → /build (×N) → /review → /security-check → /ship
+Stage 4 GROW      /launch → /measure (cadence) → /retro
+Anytime           /workflow-status  /continue-work  /adversary <target>
+```
+
+Gates are real: don't start a stage whose predecessor's gate is missing or failed. The founder can waive any gate — but the waiver is recorded in `docs/00-status.md`, never silent.
+
+## Standing rules
+
+- **Prohibited behaviors** (`.claude/references/prohibited-behaviors.md`) bind all code and research work: no test-loosening, no silent scope cuts, no fabricated evidence, no skipped gates. Recovery: STOP → REVERT → DOCUMENT → FIX → VERIFY.
+- **Research protocol** (`.claude/references/research-protocol.md`) binds all research/product artifacts: label claims [FACT]/[INFERENCE]/[ASSUMPTION], date sources, check `docs/knowledge/` before authoring, end with a verdict.
+- **Claims are not evidence.** Any "verified/tested/checked" statement embeds captured output or a source.
+- **Knowledge compounds.** Durable decisions → `docs/knowledge/decisions.md` when made, not just at retro. Never re-litigate a recorded decision without flagging it.
+
+## Stack
+
+Defaults in `.claude/references/stack.md` (Next.js + TypeScript, Supabase with RLS on every table, Vercel, PostHog, Stripe). Override by adding a `## Stack` section here listing only what differs.
+
+## Engineering bar (proportionate to a solo shop)
+
+- Simple and boring over clever; follow existing patterns.
+- Server-side validation at every boundary; migrations carry their RLS policies.
+- Tests where behavior can break: logic with branches, critical-path e2e. No coverage theater.
+- Secrets never committed; `.env.example` stays current.
