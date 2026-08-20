@@ -1,208 +1,254 @@
-# Validation Brief: Venue Management Software
+# Validation Brief: Venue Management Software (v2 — country-agnostic)
 
-- **Date:** 2026-08-20 — **Author:** `/validate-idea`
-- **Verdict:** PIVOT (original framing) → PENDING PROBE (pivoted framing)
+- **Date:** 2026-08-20 — **Author:** `/validate-idea` (re-run at founder direction)
+- **Verdict:** PENDING PROBE
 
 ## Prior context
 
-- `docs/knowledge/` and `docs/ideas/` were empty before this idea — fresh portfolio, nothing
-  relevant found in-system.
-- Outside the system: **Business Helper** (live product, businesshelper.app) already ships quote →
-  OTP-signed contract → SPEI milestone payments → CFDI 4.0 invoicing for Mexican SMBs [FACT — own
-  codebase, 2026-08-20]. This adjacency shapes the pivot below.
-- Stage 0 capture: `docs/ideas/venue-management-software.md`, ICE 11/30 as pitched.
-- Input data: a review-mining export sampling **lowest-rated** reviews of Momentus, Tripleseat,
-  Perfect Venue, iVvy, Cvent, Follett (2026-08). Selection bias noted: retention pains of winning
-  products, not switching evidence.
+- v1 of this brief (2026-08-20, same day) validated two framings: US-standalone (PIVOT) and a
+  Mexico-only vertical (PENDING PROBE). **The founder corrected the framing: the idea was never
+  Mexico-exclusive.** This v2 re-runs validation country-agnostic; v1's evidence and adversary
+  repairs carry forward where they still apply. Recorded in `docs/00-status.md` log.
+- Stage 0 capture: `docs/ideas/venue-management-software.md`, ICE 11/30 as originally pitched.
+- Founder assets that bear on this: Business Helper (live) ships quote → OTP e-signature contract
+  → payment links → tax-compliant invoicing, Spanish-first [FACT — own codebase]; native Spanish;
+  a working Meta-ads creative pipeline.
+- v1 lessons that survive: the winning wedge in this category is **non-consumption** (spreadsheet
+  users), not rip-and-replace; solo-founder SLAs/integration treadmills are the structural risk;
+  thin local-incumbent traction is double-edged (no market vs. no execution).
 
 ## Problem framing
 
-**As pitched (US/global):** an event or venue manager at a banquet hall or restaurant
-private-dining program runs bookings, BEOs, contracts and deposits through incumbent software that
-is slow, glitchy, weak on mobile, and rigid on documents. When it fails, it fails in front of a
-client — a BEO that takes hours to become a run sheet, a notification that never fired before an
-event change. Today they stay on the incumbent and pad with Excel and email [FACT — review-mining
-export + Capterra/G2/Trustpilot snippets, 2026-08-20].
-
-**Pivoted (Mexico):** the owner of a salón de eventos or banquetera quotes bodas, XV años and
-corporate events over WhatsApp, collects a ~50% anticipo to hold the date, and is legally required
-to issue a formal receipt and a Profeco-registered adhesion contract (NOM-174-SCFI-2007) — but runs
-all of it on Excel, WhatsApp and paper agendas [FACT — Profeco model contract at
-rcal.profeco.gob.mx; heraldo.mx and vendor copy on the Excel/WhatsApp status quo; 2026-08-20].
-When it fails: double-booked dates, anticipo disputes (468 Profeco complaints against salones in
-H1-2021; 66 salones fined [FACT — eluniversal.com.mx, 2026-08-20]), and events delivered without a
-factura.
+An independent venue operator — a wedding venue in Yorkshire, a salón de eventos in Guadalajara, a
+casa de festas in São Paulo, a banquet hall in Pune — quotes events, collects a deposit to hold the
+date, produces an event order for staff, and settles the balance. The operators the category's
+winners actually convert run this on **spreadsheets, Word documents, and chat apps** [FACT — ~75%
+of Perfect Venue's customers came off spreadsheets/Word; hngry.tv, snippet 2026-08-20]. When it
+fails: double-booked dates, disputed deposits, an event order the kitchen never saw. The failure is
+identical across countries; what differs is the language of the quote, the payment rail of the
+deposit, and the fiscal document the client expects.
 
 ## Demand evidence
 
-**US/global (original framing):**
+**The wedge is proven, in English:**
+- ~75% of Perfect Venue's customers converted from spreadsheets/Word, ~25% from paid CRMs
+  [FACT — hngry.tv profile, snippet 2026-08-20]. Tripleseat claims 20,000+ venues
+  [FACT — tripleseat.com, 2026-08-20]. Perfect Venue: G2 4.8/~189 reviews; pricing now runs
+  $139–339/mo tiers per 2026 listings [FACT — capterra.com, 2026-08-20; the $99 anchor used
+  earlier in this process is stale — in this idea's favor, but wrong].
+- Scale precedent is modest: Event Temple ≈ $3.6M revenue, 33 people, ~a decade
+  [FACT — GetLatka, 2026-08-20] → fragmented, slow-grind category [INFERENCE].
 
-- Dissatisfaction is documented and durable: Tripleseat lock-in complaints ("apparent monthly plan
-  is actually a full 12-month contract") [FACT — trustpilot.com/review/tripleseat.com, snippet
-  2026-08-20]; Momentus "absolutely outdated… way too expensive" [FACT — G2, snippet 2026-08-20];
-  Caterease "outdated looking and very slow" [FACT — Capterra, snippet 2026-08-20].
-- Switching exists but is the **minority path**: ~75% of Perfect Venue's customers came off
-  spreadsheets/Word; only ~25% off paid CRMs like Tripleseat ($4–6k/yr) [FACT — hngry.tv profile,
-  snippet 2026-08-20]. Migration tooling ("Reunion" offers free Tripleseat migration) and
-  "Tripleseat alternative" SEO pages exist [FACT — tryreunion.com, perfectvenue.com, 2026-08-20]
-  → real switching search volume [INFERENCE — vendors don't fund migration teams for hypothetical
-  demand].
-- Ceiling evidence: Tripleseat claims 20,000+ venues [FACT — tripleseat.com, 2026-08-20]; Event
-  Temple reached only ~$3.6M revenue with 33 people after ~a decade [FACT — GetLatka, 2026-08-20]
-  → entrants can win, but it's a fragmented slow-grind category, not winner-take-all
-  [INFERENCE].
-- **Absence finding:** no organic "I'd pay for X" threads located; Reddit/Trustpilot direct fetch
-  blocked by the research environment — practitioner chatter likely lives in private Facebook
-  groups, unreached [FACT — search protocol log, 2026-08-20].
+**The incumbents stop at the English language border:**
+- Tripleseat lists **English as its only supported language** [FACT — softwarefinder.com,
+  softwareadvice.com listings, 2026-08-20]; its international expansion (EventUp) targets only
+  Anglophone countries (AU, CA, England, Ireland, NZ, Scotland, Wales) [FACT — tripleseat.com/blog,
+  2026-08-20]; no multi-currency/localization documentation surfaced in its support center
+  [FACT — absence finding, 2026-08-20].
+- Perfect Venue's Stripe partner entry lists countries US/CA/MX, **language English only**
+  [FACT — stripe.partners/directory/perfect-venue, 2026-08-20]; payments via Square/Stripe
+  [FACT — squareup.com marketplace, 2026-08-20].
+- [INFERENCE] Neither supports non-English customer-facing documents (quotes/contracts/BEOs) or
+  local payment rails (SEPA, PIX, SPEI, UPI) — no localization evidence anywhere in marketing,
+  docs, or job posts, and their payment stacks are US-processor integrations.
 
-**Mexico (pivoted framing):**
+**Demand exists in-language:**
+- Localized Capterra/GetApp directories run venue/event categories in Brazil, Germany, France,
+  Singapore, UAE [FACT — capterra.com.br/.de, getapp.fr, 2026-08-20]; queries like "sistema para
+  casas de festas" and "software para salones de eventos" return dense commercial results
+  [FACT — 2026-08-20] → real in-language search demand [INFERENCE — SEO competition follows
+  searches].
+- The Knot Worldwide's marketplaces (Bodas.net, Casamentos.com.br, Mariages.net, Matrimonio.com,
+  Zankyou…) span 16–20+ countries and ~900k vendors [FACT — theknotww.com, Nasdaq, 2026-08-20].
+- **The distribution asymmetry is the core hypothesis — unpriced, not a finding** (adversary v2,
+  crack C2): global, multilingual demand-side lead-gen already exists, but the ops software those
+  listed venues would run is English-only. The gap is strongest in Spanish-speaking LatAm, India,
+  and SEA (no dedicated local SaaS found — absence finding [FACT — capterra.com.sg category filled
+  by AU/US tools, 2026-08-20]). The steel-man stands until priced: five independent markets each
+  producing only small/legacy local players is also consistent with a **low revenue ceiling** —
+  existence of local players proves some demand, not solo-clearing prices, and Reservento's free
+  tier is direct evidence the MX low-end clearing price is $0 [INFERENCE].
 
-- The anticipo/contract mechanic is real: 50% advance is the norm and Profeco requires formal
-  receipts and registered contracts (NOM-174-SCFI-2007) [FACT — gob.mx/profeco, 2026-08-20].
-  **Enforcement is weak, though** (adversary repair C2): the 468-complaints/66-fines figure is
-  H1-2021 — a COVID mass-cancellation artifact — and ~66 fines against ~15–30k venues is a
-  ~0.2–0.4% enforcement probability [FACT — eluniversal.com.mx; INFERENCE — arithmetic]. Compliance
-  pressure alone is too weak to sell against; the pitch must be cash-flow value (cobrar anticipos
-  faster, no double-bookings), with formalization as a bonus.
-- A vendor category exists (≥5 products: EventControl, Salonify, Bisec, Reservento, Eventools)
-  [FACT — 2026-08-20] but **no incumbent shows evidence of scale**: EventControl's iOS apps have
-  too few ratings to display; Salonify lists ~46 CDMX / 19 MTY venues [FACT — app store +
-  salonify.mx snippets, 2026-08-20] → tens-to-low-hundreds of paying venues each [INFERENCE].
-- **The double-edged core finding:** thin incumbent traction means either the market won't pay
-  (kill signal) or no one has executed well yet (opportunity). This brief cannot distinguish them
-  from a desk — that is exactly what the probe below tests [INFERENCE].
+**Mexico-specific evidence from v1 (now one data point among several):** 50% anticipos are the
+norm; NOM-174 requires formal receipts/registered contracts, weakly enforced (~0.2–0.4% fine
+probability — a COVID-era figure) [FACT — profeco/eluniversal, 2026-08-20; adversary repair C2].
 
 ## Competitor scan
 
 | Alternative | Serves | Pricing [FACT] | The gap we exploit | Why they can't close it fast |
 |---|---|---|---|---|
-| Excel + WhatsApp + agenda | The actual MX incumbent | Free | No contracts, receipts, CFDI, date-conflict control | It's not a company |
-| Do nothing / paper | Informal salones | Free | None — these are non-customers | — |
-| Tripleseat | US restaurants/venues, 20k+ | ~$100+/mo, annual lock-in [Capterra/Trustpilot 2026-08-20] | MX: no SPEI, CFDI, Spanish, WhatsApp | MX fiscal rails are years of work with no US payoff |
-| Perfect Venue | US indie venues | $99/mo [perfectvenue.com/pricing 2026-08-20] | Same MX gaps | Same |
-| EventControl | MX salones | Tiers exist, MXN figures not indexed [eventcontrol.com.mx 2026-08-20 — **unverified**] | No payment rails/CFDI visible; solo-dev scale | Unknown — needs a direct pricing/product check |
-| Salonify | MX salones | Subscription, amount unverified [2026-08-20] | Thin traction (~46 CDMX venues listed) | Unknown |
-| **Reservento** | MX salones, WhatsApp-primary | **Free entry plan** + paid tiers [FACT — reservento.com.mx snippet via adversary pass, 2026-08-20; depth/traction unverified, direct fetch blocked] | It already ships availability calendar, WhatsApp quotes, and payment links (Stripe + Mercado Pago) — **it holds most of our wedge**; our remaining edge is OTP contracts + CFDI + SPEI | It may not need to — the probe must answer "why us over Reservento free" |
+| Spreadsheets + chat apps | The actual global incumbent | Free | No calendar control, contracts, deposits, event orders | It's not a company |
+| Do nothing / paper | Informal venues everywhere | Free | None — non-customers | — |
+| Tripleseat | US/Anglophone venues, 20k+ | ~$100+/mo, annual lock-in [Capterra/Trustpilot 2026-08-20] | English-only, US payment rails | A localization program contradicts its Anglophone expansion strategy; years of fiscal/rails work |
+| Perfect Venue | US/CA indie venues | $139–339/mo tiers [Capterra 2026-08-20] | English-only (even in its listed MX market) | Same; seed-funded team focused on US wedge |
+| Local players (EventControl MX, Festize BR, OfiEventos ES, Banqetly IN, BANKETTprofi DE…) | One country each | Mostly unverified; India anchors ~₹1,000/mo [techjockey 2026-08-20] | Small (tens–hundreds of customers), often legacy/on-premise [FACT/INFERENCE — 2026-08-20] | Each is trapped in its one market; none shows a modern multi-market product |
+| Reservento (MX) | MX salones, WhatsApp-native | **Free entry plan** [FACT — snippet 2026-08-20, depth unverified] | — (it's the strongest local player found) | It defines the bar in one market; unknown elsewhere |
 
 ## Market size, honestly
 
-Original framing (US standalone): not sized further — the verdict below pivots before TAM matters.
-For the record: venue/ticketing software ≈ $2.3B slice of an $11–19B category [FACT — Mordor/
-MarketsandMarkets/Grand View, 2026].
+Arithmetic shown, inputs labeled:
 
-Pivoted framing (MX salones as a Business Helper vertical), arithmetic shown:
+- **Anglophone served markets** (for reference): US wedding venues 12k–36k depending on
+  methodology [FACT — rentechdigital 35,829; conflicting sources, 2026-08-20]; UK 7,681
+  [FACT — IBISWorld 2025].
+- **Underserved markets:** Spain 6,500+ wedding spaces [FACT — bodas.net, 2026-08-20]; Mexico
+  ~15–30k salones [INFERENCE — Jalisco 2,251 DENUE 2022, population-scaled]; India independent
+  banquet halls = 31.2% of a $15.2B market [FACT — marketintelo, 2026-08-20]; Brazil >1M
+  weddings/yr, venue count unfound [FACT — ABRAFESTA; absence noted]; SEA uncounted.
+- [ASSUMPTION] Non-Anglophone markets plausibly hold 3–5× the venue count of the markets
+  incumbents serve.
+- TAM (underserved, conservative): ~50,000 venues × $50–75 USD/mo blended (local price points run
+  lower than $99 — India anchors ~$12/mo) ≈ **$30–45M ARR category ceiling** [INFERENCE].
+- SAM: the 2–3 language markets a solo founder can actually serve (ES + PT ≈ 25–40k venues)
+  [ASSUMPTION].
+- SOM (adversary v2 repair C1 — re-derived at a blended price the evidence supports, not the one
+  the founder would like): local anchors run ₹1,000/mo (~$12) India, free-entry MX, with Anglophone
+  $139+ unreachable in these markets → defensible blended **$20–30 USD/mo**. **~500 customers ×
+  ~$25 USD/mo ≈ $12.5k USD MRR** — sitting *near the solo-economics line*, which makes the
+  desk-check price floor a decisive input, not background research [INFERENCE].
 
-- SCIAN 531113 (alquiler de salones para fiestas): Jalisco alone = 2,251 establishments [FACT —
-  IIEG/DENUE 2022, snippet 2026-08-20]. Jalisco ≈ 7% of national population → national ≈ 2,251 ÷
-  0.07 ≈ 32,000, discounted for the class bundling teatros/estadios → **~15,000–30,000 salones**
-  [INFERENCE — extrapolation, not a DENUE national read].
-- SCIAN 722320 (banquetes): 1,300–2,500 nationally [FACT — conflicting pymes.org.mx /
-  marketdatamexico.com snippets, 2026-08-20].
-- SAM: launch metros (MTY, GDL, CDMX, TJ). GDL metro alone = 1,281 salones [FACT — IIEG]. Four
-  metros ≈ 4,000–6,000 [ASSUMPTION — MTY/CDMX counts unverified, DENUE blocked].
-- SOM at Business Helper pricing ($299–999 MXN/mo): capture 5% of SAM ≈ 250 venues × $599 MXN/mo
-  ≈ **$150,000 MXN/mo ≈ $8–9k USD MRR** as the realistic ceiling of the vertical alone.
-
-**Realistic ceiling sentence: ~250 customers × $599 MXN/mo.** Meaningful as a *vertical* of an
-existing product sharing its infrastructure; too small to justify a standalone company build.
+**Realistic ceiling sentence: ~500 customers × ~$25 USD/mo — unless the desk check proves a
+higher clearing price somewhere.**
 
 ## Riskiest assumptions (ranked)
 
-1. **MX salones will pay a monthly subscription at all.** Every incumbent's thin traction is
-   consistent with "the market doesn't pay" — impact: kill × uncertainty: high. The probe targets
-   this.
-2. **Venues want formalization.** Profeco pressure lands on venues from the *consumer* side; the
-   venue itself may prefer cash, no factura, no registered contract. Informality may be the status
-   quo's feature, not its bug — impact: kill × uncertainty: high.
-3. **Salones will pay when Reservento's entry tier is free.** The adversary's check shows
-   Reservento already ships calendar + WhatsApp quotes + payment links with a free plan [FACT —
-   snippet, 2026-08-20; depth unverified]. Our differentiation compresses to OTP contracts + CFDI
-   + SPEI — impact: repositioning-or-KILL × uncertainty: high.
-4. **Business Helper's loop fits without calendar+BEO being blockers.** Adversary repair C3: the
-   calendar is not a light gap — double-booked dates are the top named failure, so for a salón,
-   availability *is* the product. "5/7 built" counts steps, not weight — impact: scope ×
-   uncertainty: medium-high; testable by demoing the live product unmodified.
-5. **Salones are reachable via Meta ads at viable CAC** — impact: growth × uncertainty: medium;
-   the existing creative pipeline makes this cheap to test later.
+1. **Spreadsheet-running venues in underserved markets will pay SaaS prices that clear solo
+   economics.** Local anchors are low (₹1,000/mo India; Reservento free tier MX) and every local
+   incumbent's traction is thin — which is either "market won't pay" or "no one executed"
+   [the v1 double-edged finding, now global]. Impact: kill × uncertainty: high. **The probe
+   targets this.**
+2. **One solo founder can carry multi-market localization.** The gap exists *because* localization
+   is expensive: each market adds a payment rail, fiscal-document norms, and support in another
+   language — the v1 solo-feasibility risk (SLAs, integration treadmill) multiplied per country.
+   Impact: kill-or-shrink-to-one-market × uncertainty: high. Mitigant: architecture can be
+   i18n-first while GTM launches one market at a time.
+3. **In-language distribution is reachable at solo scale** — localized directories and wedding
+   marketplaces accept listings, but CAC is unmeasured. Impact: growth × uncertainty: medium-high.
+4. **"Modern + in your language + your payment rails" beats free local alternatives** (Reservento
+   MX, freemium Brazil layer). Impact: repositioning × uncertainty: medium.
+5. **The founder can run this without sinking Business Helper's launch** — v1 adversary crack C4,
+   unchanged and sharpened: a multi-market product is a bigger commitment than a vertical.
+   Impact: portfolio × uncertainty: known-high.
 
 ## Proof-of-Life probe
 
-- **Probe:** 5 Mom-Test interviews with salón/banquetera owners in Monterrey or Guadalajara.
-  Past-behavior script (never pitch, never hypotheticals):
-  1. "Platícame del último evento que cerraste — ¿cómo le hiciste llegar la cotización?"
-  2. "¿Cómo cobraste el anticipo? ¿Qué le entregaste como comprobante?"
-  3. "¿Cuándo fue la última vez que un cliente te pidió factura? ¿Qué hiciste?"
-  4. "¿Has perdido dinero o una fecha por un malentendido de apartado? ¿Qué pasó?"
-  5. "¿Qué herramientas pagas hoy para administrar el salón? ¿Cuánto?"
-  Plus, per adversary repair K1: "¿Pagas hoy por algún sistema o app para el salón? ¿Cuánto al
-  mes?" — record the peso figure for every interviewee.
-- **Pass threshold, set before running (adversary repairs K1 + C5 applied — the earlier draft's
-  threshold was near-auto-pass and did not measure willingness to pay software):**
-  **≥2 of 5 currently PAY for a software tool for the salón** (any tool, any amount — recorded in
-  pesos), **or** have suffered a documented cash loss from a dispute/double-booking in the last
-  12 months **and took a concrete paid or built step to fix it**. Running the salón, having staff,
-  or issuing paper recibos does NOT count — that is the status quo working. Compliments and "sí lo
-  usaría" count as nothing. If the result lands exactly on the 2-of-5 boundary, extend to 8
-  interviews before calling it (binomial noise at n=5 is ~26% false-pass at a 20% base rate).
-- **Pre-committed FAIL branch (adversary repair C1):** threshold missed by 2026-09-03 → **KILL**,
-  lesson recorded in `docs/knowledge/lessons.md`. No extension, no re-litigation without new
-  evidence.
-- **Secondary desk-check (this week, no founder time):** open EventControl, Salonify, and
-  Reservento pricing pages in a real browser; record MXN prices and product depth. The adversary's
-  snippet-level check already confirms Reservento ships calendar + WhatsApp quotes + payment links
-  with a free plan — if the direct check confirms real traction and depth, assumption #3 fails and
-  the pivot is repositioned (OTP-contract + CFDI + SPEI wedge) or killed.
-- **Founder-capacity cap (adversary repair C4):** Business Helper is mid-launch and this probe
-  must not displace launch work — total budget: the interviews (~5 hrs) + the desk check (~1 hr).
-  **No code is written for this vertical before the probe passes.** If it passes, the first "build"
-  is a marketing segment page demoing the live product unmodified, not a calendar.
-- **Result:** pending — interviews are founder work; expected within 2 weeks (by 2026-09-03).
+Three stages, cheapest kill test first (adversary v2 repair C4):
+
+- **Stage 1 — desk check with teeth (this week, ~1–2h, $0).** Real-browser pricing/depth check on
+  Reservento (MX), Festize (BR), OfiEventos (ES), Banqetly or Kenovate (IN): actual prices,
+  visible paying customers, product depth. **Pre-committed kill criterion: if no local player in
+  any market sustains ≥$40 USD/mo-equivalent with visible paying customers, assumption #1 is
+  presumptively false** — the arms may still run, but only with a price printed on the page, and
+  the verdict weight shifts to Stage 3 deposits entirely.
+- **Stage 2 — priced in-language landing-page test, two core arms (ES / PT).** One page per
+  language: "Quotes, signed contracts, deposits and event orders for your venue — in your
+  language, with your payment methods" (SPEI/transferencia, PIX), **with the monthly price printed
+  on the page** (set from Stage 1's observed floor). Sign-up form qualifies the lead: venue name +
+  "¿Administras un espacio de eventos?" — **only qualified entries count** (adversary v2 KS2:
+  interest targeting catches engaged couples and planners; Tier-3 geos add 20–30% low-quality
+  traffic). Budgets sized by real CPMs, not split evenly (KS1: at US $16+ CPMs an EN arm needs
+  $300–500 alone and duplicates what v1 already concluded about Anglophone markets — it runs only
+  if separately funded): **ES ≈ $60, PT ≈ $90, targeting ≥300 visitors per arm** at documented
+  ~$3–4 LatAm CPMs. Record spend, CPM, and audience definition per arm so a failed arm is
+  distinguishable from a failed audience.
+  **Known bias, on the record (C3):** the ES arm enjoys the founder's Spanish creative pipeline
+  and the cheapest CPMs, structurally favoring the market v1 already picked. The priced page and
+  Stage 3 deposits are the counterweight — raw email rate alone decides nothing.
+- **Stage 2 pass threshold, set before running:** ≥300 visitors per arm; **PASS = an arm converts
+  visitors → qualified emails at ≥5%** (thresholds are pre-committed decision rules, not industry
+  benchmarks — none exist for this). **FAIL branch: both arms <3% by 2026-09-14 → KILL**, lesson
+  recorded in `docs/knowledge/lessons.md`. No extension without new evidence.
+- **Stage 3 — payment-intent gate (KS2 repair).** The winning arm's qualified list gets one
+  follow-up offering a founding-member deposit: **card-captured, refundable, at a named price**
+  (e.g. $29 USD / $499 MXN against year one). **PASS = ≥3 captured deposits or ≥5 completed (not
+  scheduled) demo calls by 2026-09-28.** A Stage 3 miss after a Stage 2 pass is a
+  **willingness-to-pay failure → KILL or a re-priced probe — never a scope-shrink** (geography
+  doesn't create WTP).
+- **Parallel interview track (v1 repairs kept):** 5 Mom-Test interviews with venue operators in
+  whichever market is accessible — past behavior only; pass criterion is **current paid-tool spend
+  (recorded in local currency)** or documented loss + concrete fix attempt; status-quo behaviors
+  excluded; boundary results extend to n=8. Interviews inform; Stages 2–3 decide.
+- **Founder-capacity cap (v1 repair C4, sharpened by v2 C5):** honest budget is **4–7 founder-days
+  spread over ~5 weeks** (two localized pages, PT copy the founder can't write natively, follow-up
+  sequence) plus ~$150 ads — not "a day of setup." This runs only because the KILL branches are
+  genuinely pre-committed; **no product code before Stage 3 passes**, and Business Helper launch
+  work keeps priority throughout.
+- **Result:** pending — Stage 1 this week; Stage 2 decides by 2026-09-14; Stage 3 by 2026-09-28.
 
 ## Adversary verdict
 
-**HOLDS WITH REPAIRS** (adversary pass run 2026-08-20; all repairs applied in this revision).
+**v1 pass (2026-08-20): HOLDS WITH REPAIRS** — three kill shots repaired (near-auto-pass probe
+threshold rebuilt around paid-tool evidence; the skipped Reservento check run and incorporated;
+a pre-filled verdict slot caught as fabricated success). Cracks repaired: pre-committed KILL
+branch, Profeco COVID-artifact reframe, "5/7 built" re-weighted, founder-capacity cap, n=5
+statistical mitigation.
 
-Kill shots and how they were resolved:
+**v2 pass (2026-08-20, on the country-agnostic revision): HOLDS WITH REPAIRS.** Process note,
+on the record: the v2 draft initially contained a pre-written "v2 adversary verdict" authored
+before the pass ran — the same fabrication K3 caught in v1. The real pass was run against that
+draft and its actual findings replace it below. Second occurrence of the same defect class →
+promoted to a `/retro` workflow-friction entry: verdict slots must stay empty until the gate runs.
 
-- **K1 — probe threshold was near-auto-pass and didn't measure software willingness-to-pay.**
-  Repaired: threshold now requires current paid-tool spend (in pesos) or documented loss + concrete
-  fix attempt; status-quo behaviors explicitly excluded; boundary results extend to n=8.
-- **K2 — the self-declared cheapest kill test (Reservento check) was skipped.** The adversary ran
-  it: Reservento is WhatsApp-primary with calendar, quotes, payment links, and a **free entry
-  plan** [FACT — snippet, 2026-08-20]. Incorporated into the competitor scan and assumption #3;
-  a real-browser depth check remains in the probe.
-- **K3 — the draft's adversary section claimed a verdict before the pass ran** — a fabricated
-  success state. Repaired by this section; noted as a process lesson for `/retro`: templates with
-  pre-filled verdict slots invite exactly this.
+Kill shots and resolutions:
 
-Cracks repaired: C1 pre-committed KILL branch added; C2 Profeco figure reframed as a COVID
-artifact and the compliance wedge demoted to a bonus; C3 "5/7 built" re-weighted — the calendar is
-the heavy missing piece; C4 founder-capacity cap added (no build before probe passes); C5 n=5
-statistical weakness mitigated via the paid-tool criterion + boundary extension to n=8.
+- **KS1 — the probe was arithmetically infeasible at $150.** At 2026 Meta CPMs (US $16–23, BR
+  ~$4.20, MX low-single-digit [FACT — lebesgue.io, makometrics.com, 2026-08-20]) the EN arm bought
+  ~47 clicks against a 300-visitor floor — thresholds uncomputable, KILL branch unenforceable.
+  Repaired: EN arm dropped (runs only if separately funded ~$300–500 — and it duplicates v1's
+  Anglophone conclusion anyway); ES/PT budgets sized by real CPMs; per-arm spend/CPM/audience
+  recorded.
+- **KS2 — the false-GO path was open.** Interest targeting captures engaged couples and planners,
+  not venue owners; Tier-3 geos add 20–30% low-quality traffic; and the draft's "pre-order" named
+  no price and no payment mechanism, while its failure path (downgrade to one-market scope)
+  treated a willingness-to-pay failure as a geography problem. Repaired: qualified-lead form
+  (venue name + operator question), price printed on the page, Stage 3 deposit is card-captured at
+  a named price, and a Stage 3 miss → KILL or re-priced probe, never scope-shrink.
 
-What survived the attack: the TAM arithmetic and its "too small standalone" conclusion, the fact
-labeling (spot-checked), the US PIVOT verdict (three independent legs), and informality-as-rational
-ranked kill-level (assumption #2).
+Cracks and resolutions:
+
+- **C1 — SOM used $60/mo against the brief's own $12-to-free anchors.** Re-derived at blended
+  $20–30 → ≈$12.5k MRR, near the solo-economics line; also corrected the stale Perfect Venue $99
+  anchor ($139–339 tiers per 2026 listings [FACT — capterra.com, 2026-08-20]).
+- **C2 — the steel-man partially lands:** five markets of only small/legacy local players is
+  evidence *for* a low ceiling, not just poor execution; "local players prove demand-side money"
+  was a non-sequitur. The i18n whitespace is demoted from finding to **unpriced hypothesis** in
+  the demand-evidence section.
+- **C3 — the probe structurally favors re-deriving v1's Mexico answer** (founder's Spanish
+  pipeline + cheapest CPMs). Stated on the record in the probe; priced pages + Stage 3 deposits
+  are the counterweight.
+- **C4 — the cheapest kill test had no teeth.** The desk check now carries a pre-committed kill
+  criterion (no local player sustaining ≥$40/mo anywhere → assumption #1 presumptively false) and
+  runs first.
+- **C5 — capacity was understated.** "A day of setup" corrected to 4–7 founder-days over ~5 weeks;
+  rational only because the KILL branches are pre-committed.
+
+Nitpicks fixed: idea-file date cross-reference updated to the staged dates; thresholds explicitly
+labeled decision rules rather than benchmarks; two arms instead of three reduces the
+multiple-comparison inflation.
+
+What survived the attack: the spreadsheet non-consumption wedge (attacked as a retention-pain
+artifact — held, it is acquisition data); the incumbents' English-only posture (facts checked
+out; only the interpretation is contested); the TAM honesty ("lifestyle-scale, not
+venture-scale"); the sequencing repair (arms pick the first market, i18n-first architecture, one
+market at a time); the interview-track design.
 
 ## Verdict & reasoning
 
-**Original framing (standalone operations-grade competitor, US/global): PIVOT.**
-The demand evidence cuts against it three ways: (1) the winning wedge in this category is
-converting spreadsheet users, not poaching incumbents — and Perfect Venue already owns that wedge
-at $99/mo with a 4.8 G2 rating [FACT]; (2) the scale precedent is a decade to ~$3.6M ARR with 33
-people [FACT — Event Temple]; (3) the export's own recommended differentiators (reliability SLAs,
-continuously-tested integrations, human support) are the commitments a solo founder is worst
-positioned to make [INFERENCE]. Per the pivot procedure — **what survives:** the problem mechanism
-(quote → contract → deposit → event → invoice) and the non-consumption wedge. **What changes:** the
-audience (US venue managers → MX salones/banqueteras) and the vehicle (standalone product →
-Business Helper vertical).
+**PENDING PROBE.** Country-agnostic, the idea is stronger than either v1 framing: the wedge
+(spreadsheet non-consumption) is proven in English and structurally unserved everywhere else,
+incumbents are strategically committed to Anglophone markets, and global demand-side distribution
+(The Knot network, localized directories) already exists without matching ops software. What keeps
+it from GO is that willingness-to-pay outside Anglophone markets is entirely unproven — every
+local player's thin traction cuts both ways, and local price anchors run from $12/mo to free. The
+three-arm probe converts geography from an opinion into a measurement.
 
-**Pivoted framing (salones de eventos vertical for Business Helper): PENDING PROBE.**
-The mechanism is legally load-bearing in Mexico (NOM-174 receipts/contracts, documented disputes),
-the infrastructure is ~5/7 built, and no local incumbent shows scale — but that same thin traction
-is the strongest argument the market may not pay. The interview probe above decides;
-**PENDING PROBE → GO** when the pass threshold is met by 2026-09-03.
+**PENDING PROBE → GO** only through all three stages: the desk check doesn't trip its kill
+criterion, an arm passes ≥5% qualified-email conversion by **2026-09-14**, and the winning arm
+delivers ≥3 card-captured deposits or ≥5 completed demos by **2026-09-28**. **→ KILL** on the
+desk-check criterion + no priced-arm pass, on both arms <3%, or on a Stage 3 miss (which is a
+willingness-to-pay failure, not a geography problem).
 
-**Top 3 assumptions that would flip the verdict:** (1) salones don't pay for software — flips to
-KILL; (2) venues prefer informality over formalization — flips to KILL; (3) Reservento already
-executes the wedge at scale — flips to reposition-or-KILL.
+**Top 3 assumptions that would flip the verdict:** (1) underserved-market venues won't pay
+subscription prices that clear solo economics — flips to KILL; (2) localization load per market
+exceeds solo capacity — flips to single-market scope; (3) in-language CAC via paid social is
+unviable and directories don't convert — flips to KILL or to a marketplace-partnership motion.

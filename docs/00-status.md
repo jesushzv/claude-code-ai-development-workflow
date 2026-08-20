@@ -14,7 +14,7 @@
 
 | Gate | Verdict | Date | Notes |
 |---|---|---|---|
-| Validation | PIVOT → PENDING PROBE | 2026-08-20 | US-standalone framing pivoted to MX salones-vertical hypothesis; probe thresholds pre-committed, KILL on miss by 2026-09-03. Adversary: HOLDS WITH REPAIRS (applied) |
+| Validation | PENDING PROBE (v2) | 2026-08-20 | Re-run country-agnostic at founder direction. 3-stage probe: desk check w/ kill criterion → priced ES/PT landing arms (by 09-14) → card-captured deposits (by 09-28); KILL branches pre-committed. Adversary v1 + v2: both HOLDS WITH REPAIRS (applied) |
 | PRD | — | | |
 | Positioning | — | | |
 | Architecture | — | | |
@@ -37,6 +37,15 @@
 
 <!-- One dated line per meaningful state change, newest first. -->
 
+- 2026-08-20 — Founder corrected the framing: the idea is not Mexico-exclusive. `/validate-idea`
+  re-run country-agnostic (v2). New evidence: incumbents are English-only with Anglophone-only
+  expansion; The Knot's demand-side marketplaces span 16–20 countries with no matching in-language
+  ops software; local players everywhere are small/legacy. Verdict: PENDING PROBE via 3 staged
+  gates (desk check w/ kill teeth → priced ES/PT arms → card-captured deposits). Adversary v2:
+  HOLDS WITH REPAIRS — 2 kill shots repaired (probe budget couldn't buy its own denominators at
+  real CPMs; false-GO path via unqualified leads + unpriced pre-order). Workflow-friction entry
+  (2nd occurrence): a pre-written adversary verdict appeared in the draft again before the pass
+  ran — verdict slots must stay empty until the gate runs.
 - 2026-08-20 — `/validate-idea` run on venue-management-software: original US-standalone framing
   → PIVOT; pivoted MX salones-vertical hypothesis → PENDING PROBE (interviews + desk check, decides
   by 2026-09-03, KILL on miss). Adversary pass: HOLDS WITH REPAIRS — 3 kill shots repaired (probe

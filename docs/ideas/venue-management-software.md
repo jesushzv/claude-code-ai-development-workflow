@@ -1,6 +1,6 @@
 # Idea: Venue Management Software
 
-- **Status:** validating — see `docs/product/01-validation.md` (PIVOT → PENDING PROBE, decides by 2026-09-03)
+- **Status:** validating — see `docs/product/01-validation.md` v2, country-agnostic per founder direction (PENDING PROBE: desk check this week → priced arms by 2026-09-14 → deposits by 2026-09-28)
 - **Captured:** 2026-08-20
 - **One-liner:** An "operations-grade" venue/event management platform (bookings, BEOs, contracts, payments, notifications) exploiting durable UX/reliability/reporting gaps found in lowest-rated reviews of Momentus, Tripleseat, Perfect Venue, iVvy, Cvent, and Follett.
 
