@@ -37,6 +37,10 @@
 
 <!-- One dated line per meaningful state change, newest first. -->
 
+- 2026-08-21 — `/new-idea` captured purchase-order-tracking (ICE 12/30; founder unavailable, so
+  interview gaps recorded as [ASSUMPTION]s in the idea file). Backlog now has a rival to
+  venue-management-software (mid-validation, PENDING PROBE) — next honest step is `/compare-ideas`
+  once the founder answers the open capture questions, or after the venue probe resolves.
 - 2026-08-20 — Founder corrected the framing: the idea is not Mexico-exclusive. `/validate-idea`
   re-run country-agnostic (v2). New evidence: incumbents are English-only with Anglophone-only
   expansion; The Knot's demand-side marketplaces span 16–20 countries with no matching in-language
