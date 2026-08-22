@@ -33,9 +33,21 @@
 
 <!-- Every skipped gate or accepted risk gets a dated line here. Nothing is skipped silently. -->
 
+- 2026-08-22 — **DropWatch (side track):** founder supplied a finished external validation brief
+  (idea, positioning, design system, copy, pricing — all decided) and directed a straight build of
+  the validation landing page. In-repo Stage 0–2 artifacts and gates waived by founder for this
+  idea; the landing page IS the Stage-1 probe. Code lives in `products/dropwatch-landing/`.
+
 ## Log
 
 <!-- One dated line per meaningful state change, newest first. -->
+
+- 2026-08-22 — DropWatch validation landing page built from the founder's external brief
+  (`products/dropwatch-landing/`): copy + design system implemented verbatim; leads captured to
+  Supabase `dropwatch_leads` (RLS insert-only for anon, verified); QA'd at 1280px and 375px
+  (0px overflow). Deviations from the brief recorded in the PR (no AI Studio / Gemini / Firebase
+  in this environment — framework stack used instead; hero image and logo are flat token-palette
+  SVGs, not generated photos).
 
 - 2026-08-20 — Founder corrected the framing: the idea is not Mexico-exclusive. `/validate-idea`
   re-run country-agnostic (v2). New evidence: incumbents are English-only with Anglophone-only
