@@ -52,7 +52,10 @@
   (RLS insert-only for anon, verified); QA'd at 1280px and 375px (0px overflow). Deviations from
   the brief recorded in the PR (no AI Studio / Gemini / Firebase in this environment — framework
   stack used instead; hero image and logo are flat token-palette SVGs, not generated photos).
-
+- 2026-08-21 — `/new-idea` captured purchase-order-tracking (ICE 12/30; founder unavailable, so
+  interview gaps recorded as [ASSUMPTION]s in the idea file). Backlog now has a rival to
+  venue-management-software (mid-validation, PENDING PROBE) — next honest step is `/compare-ideas`
+  once the founder answers the open capture questions, or after the venue probe resolves.
 - 2026-08-20 — Founder corrected the framing: the idea is not Mexico-exclusive. `/validate-idea`
   re-run country-agnostic (v2). New evidence: incumbents are English-only with Anglophone-only
   expansion; The Knot's demand-side marketplaces span 16–20 countries with no matching in-language
