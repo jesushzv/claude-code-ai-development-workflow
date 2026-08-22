@@ -12,6 +12,13 @@ npm run build      # production build → dist/
 node scripts/qa-shots.mjs  # QA screenshots + og.png capture (needs Playwright chromium)
 ```
 
+## Deployment
+
+Vercel project `dropwatch-landing` (team `jesushzvs-projects`) is linked to
+this repo with root directory `products/dropwatch-landing`. Every push gets a
+preview deployment; merging to the default branch deploys production at
+https://dropwatch-landing-jesushzvs-projects.vercel.app
+
 ## Lead capture
 
 Signups POST to Supabase (`business-helper` project, table `dropwatch_leads`)
